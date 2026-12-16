@@ -49,9 +49,10 @@
 
     <h2>1. Données personnelles que nous collectons</h2>
     <ul>
-        <li><strong>Obligatoires :</strong> Identifiant de l'appareil (UUID de l'appareil), pseudonyme</li>
+        <li><strong>Obligatoires :</strong> Identifiant de l'appareil (UUID de l'appareil), Identifiant de connexion anonyme, pseudonyme</li>
         <li><strong>Facultatives :</strong> Jeton de notification push, langue des notifications, fuseau horaire de l'appareil et paramètre pays/région de l'appareil (si vous autorisez les notifications du tableau d'affichage ou les notifications push BokBulBall — aucune donnée de localisation n'est collectée)</li>
         <li><strong>Collectées automatiquement lors de l'utilisation du Service :</strong> Adresse IP, registres d'utilisation du Service (historique des publications et commentaires, registres des signalements et sanctions, etc.), statistiques d'utilisation anonymes (version de l'application, version du système d'exploitation, type d'appareil (iPhone/iPad), plage horaire d'utilisation, paramètre pays/région, nombre de lancements, de parties et d'utilisations des fonctionnalités — informations agrégées ne permettant pas d'identifier les personnes), registres d'envoi des notifications push BokBulBall (heure d'envoi, résultat de l'envoi)</li>
+        <li>Journal d'activite par appareil : derniere date d'utilisation, nombre de jours d'utilisation, version de l'application, langue de l'application et etat des reglages de notification (rattache a l'identifiant de connexion anonyme ; supprime automatiquement apres 90 jours sans utilisation de l'application). Les registres d'utilisation du Service incluent les mentions « j'aime » et les listes d'utilisateurs bloques.</li>
     </ul>
 
     <h2>2. Finalités de la collecte des données</h2>
@@ -73,6 +74,7 @@
         <li>Les informations de réception des notifications push BokBulBall (jeton de notification push, langue des notifications, fuseau horaire et paramètre pays/région) sont supprimées immédiatement lorsque vous désactivez les notifications push BokBulBall, et sont automatiquement supprimées si vous n'utilisez pas l'application pendant 90 jours.</li>
         <li>Les registres d'envoi des notifications push BokBulBall (identifiant de l'appareil, heure d'envoi, résultat de l'envoi) sont conservés pendant 90 jours à des fins de vérification de l'envoi et d'amélioration du Service, puis automatiquement supprimés.</li>
         <li>En outre, lorsque la loi applicable l'exige, les données personnelles peuvent être conservées pendant la durée prévue par ladite loi.</li>
+        <li>Les adresses IP sont conservees 6 mois a compter de leur collecte puis supprimees automatiquement ; les journaux d'activite par appareil sont supprimes automatiquement apres 90 jours sans utilisation de l'application. (Les adresses IP des utilisateurs ayant un historique de signalement ou de sanction sont conservees aussi longtemps que leurs registres de sanction.)</li>
     </ul>
 
     <h2>4. Droit de refuser le consentement et conséquences</h2>
@@ -84,6 +86,7 @@
         <li><strong>Données transmises :</strong> Titres des publications, contenu des publications, contenu des commentaires (texte uniquement ; aucun identifiant personnel tel que les identifiants d'appareil n'est transmis)</li>
         <li><strong>Finalité de la transmission :</strong> Détection et filtrage automatiques des contenus inappropriés</li>
         <li>Pour plus d'informations sur les pratiques de traitement des données d'OpenAI, veuillez consulter la <a href="https://openai.com/privacy" target="_blank">Politique de confidentialité d'OpenAI</a>.</li>
+        <li>Le stockage des donnees, l'authentification et le traitement serveur du Service sont confies a Firebase de Google LLC (Firestore, Authentication, Cloud Functions, Storage), et les donnees sont stockees sur des serveurs Google situes aux Etats-Unis (transfert international). Donnees transferees : tous les elements de la section 1 / Quand et comment : transmises par le reseau lors de l'utilisation du Service / Conservation : voir section 3. Pour les pratiques de Google, consultez la Politique de confidentialite de Google (<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>). Si vous ne souhaitez pas que vos donnees soient transferees a l'etranger, vous pouvez cesser d'utiliser les fonctions communautaires ou utiliser « Supprimer mes donnees » dans les reglages de l'application.</li>
         <li>Pour l'envoi des notifications, les jetons de notification push sont traités par l'intermédiaire de Google LLC (Firebase Cloud Messaging) et d'Apple Inc. (Apple Push Notification service). Le contenu des notifications peut inclure le pseudonyme de l'auteur et une partie de la publication ou du commentaire. Pour les appareils ayant activé les notifications push BokBulBall, nous conservons sur nos serveurs le jeton de notification push, la langue des notifications, le fuseau horaire et le paramètre pays/région, afin d'envoyer les notifications à chaque appareil à son heure locale.</li>
     </ul>
 
@@ -106,7 +109,7 @@
     <p>Nous pouvons mettre à jour la présente Politique de confidentialité de temps à autre. Toute modification sera annoncée au sein de l'application. La poursuite de l'utilisation du Service après la publication des modifications vaut acceptation de la politique mise à jour.</p>
 
     <div class="footer">
-        <p>Date de publication : 9 decembre 2026 | Date d'entrée en vigueur : 9 decembre 2026</p>
+        <p>Date de publication : 16 decembre 2026 | Date d'entrée en vigueur : 16 decembre 2026</p>
     </div>
 </body>
 </html>

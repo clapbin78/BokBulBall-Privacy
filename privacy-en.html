@@ -49,9 +49,10 @@
 
     <h2>1. Personal Data We Collect</h2>
     <ul>
-        <li><strong>Required:</strong> Device identifier (Device UUID), Nickname</li>
+        <li><strong>Required:</strong> Device identifier (Device UUID), Anonymous sign-in identifier, Nickname</li>
         <li><strong>Optional:</strong> Push notification token, notification language, device time zone, and the device’s country/region setting (if you allow board notifications or BokBulBall push — location data is not collected)</li>
         <li><strong>Automatically collected:</strong> IP address, Service usage records (post and comment history, report and sanction records, etc.), anonymous usage statistics (app version, OS version, device type (iPhone/iPad), time of day of use, country/region setting, counts of launches, games, and feature use — aggregated information that cannot identify individuals), BokBulBall push delivery records (send time, send result)</li>
+        <li>Per-device activity record: last active date, number of active days, app version, app language, and notification settings (keyed by the anonymous sign-in identifier; automatically deleted after 90 days without using the app). Service usage records include likes and blocked-user lists.</li>
     </ul>
 
     <h2>2. Purposes of Data Collection</h2>
@@ -73,6 +74,7 @@
         <li>BokBulBall push subscription information (push notification token, notification language, time zone, and country/region setting) is deleted immediately when you turn off BokBulBall push, and is automatically deleted if you do not use the app for 90 days.</li>
         <li>BokBulBall push delivery records (device identifier, send time, send result) are retained for 90 days for the purposes of delivery verification and service improvement, and are then automatically deleted.</li>
         <li>Additionally, where required by applicable law, personal data may be retained for the period specified by such law.</li>
+        <li>IP addresses are retained for 6 months from collection and then automatically deleted; per-device activity records are automatically deleted after 90 days without using the app. (IP addresses of users with report or sanction history are retained for the same period as their sanction records.)</li>
     </ul>
 
     <h2>4. Right to Refuse and Consequences</h2>
@@ -84,6 +86,7 @@
         <li><strong>Data transmitted:</strong> Post titles, post content, comment content (text only; no personal identifiers such as device IDs are transmitted)</li>
         <li><strong>Purpose:</strong> Automatic detection and filtering of inappropriate content</li>
         <li>For information about OpenAI's data handling practices, please refer to the <a href="https://openai.com/privacy" target="_blank">OpenAI Privacy Policy</a>.</li>
+        <li>Data storage, authentication, and server processing for the Service are entrusted to Firebase by Google LLC (Firestore, Authentication, Cloud Functions, Storage), and data is stored on Google servers located in the United States (international transfer). Data transferred: all items listed in Section 1 / When and how: transmitted over the network as you use the Service / Retention: as described in Section 3. For Google's data handling practices, see the Google Privacy Policy (<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>). If you do not wish your data to be transferred abroad, you may stop using the community features or use 'Delete My Data' in the app settings.</li>
         <li>To deliver notifications, push notification tokens are processed through Google LLC (Firebase Cloud Messaging) and Apple Inc. (Apple Push Notification service). Notification content may include the author's nickname and part of the post or comment. For devices that have turned on BokBulBall push, we store the push notification token, notification language, time zone, and country/region setting on our servers in order to send it to each device at its local time.</li>
     </ul>
 
@@ -106,7 +109,7 @@
     <p>We may update this Privacy Policy from time to time. Any changes will be announced within the app. Continued use of the Service after changes are posted constitutes acceptance of the updated policy.</p>
 
     <div class="footer">
-        <p>Published: December 9, 2026 | Effective: December 9, 2026</p>
+        <p>Published: December 16, 2026 | Effective: December 16, 2026</p>
     </div>
 </body>
 </html>

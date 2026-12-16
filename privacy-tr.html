@@ -49,9 +49,10 @@
 
     <h2>1. Topladığımız Kişisel Veriler</h2>
     <ul>
-        <li><strong>Zorunlu:</strong> Cihaz tanımlayıcısı (Device UUID), Takma ad</li>
+        <li><strong>Zorunlu:</strong> Cihaz tanımlayıcısı (Device UUID), Anonim oturum açma tanımlayıcısı, Takma ad</li>
         <li><strong>İsteğe bağlı:</strong> Anlık bildirim belirteci, bildirim dili, cihaz saat dilimi ve cihazın ülke/bölge ayarı (ilan panosu bildirimlerine veya BokBulBall anlık bildirimlerine izin vermeniz halinde — konum verisi toplanmaz)</li>
         <li><strong>Hizmet kullanımı sırasında otomatik olarak toplanan:</strong> IP adresi, Hizmet kullanım kayıtları (gönderi ve yorum geçmişi, ihbar ve yaptırım kayıtları vb.), anonim kullanım istatistikleri (uygulama sürümü, işletim sistemi sürümü, cihaz türü (iPhone/iPad), kullanım saat dilimi, ülke/bölge ayarı, açılış, oyun ve özellik kullanım sayıları — bireylerin kimliğinin belirlenmesine imkan vermeyen toplu bilgiler), BokBulBall anlık bildirim gönderim kayıtları (gönderim zamanı, gönderim sonucu)</li>
+        <li>Cihaz bazlı etkinlik kaydı: son kullanım tarihi, kullanım günü sayısı, uygulama sürümü, uygulama dili ve bildirim ayarlarının durumu (anonim oturum açma tanımlayıcısına bağlıdır; uygulama 90 gün kullanılmazsa otomatik silinir). Hizmet kullanım kayıtları beğenileri ve engellenen kullanıcı listelerini içerir.</li>
     </ul>
 
     <h2>2. Veri Toplama Amaçları</h2>
@@ -73,6 +74,7 @@
         <li>BokBulBall anlık bildirim alım bilgileri (anlık bildirim belirteci, bildirim dili, saat dilimi, ülke/bölge ayarı), BokBulBall anlık bildirimlerini kapattığınızda derhal silinir ve uygulama 90 gün boyunca kullanılmazsa otomatik olarak silinir.</li>
         <li>BokBulBall anlık bildirim gönderim kayıtları (cihaz tanımlayıcısı, gönderim zamanı, gönderim sonucu), gönderimin doğrulanması ve Hizmetin iyileştirilmesi amacıyla 90 gün süreyle saklanır ve ardından otomatik olarak silinir.</li>
         <li>Ayrıca, yürürlükteki yasaların gerektirdiği durumlarda kişisel veriler, ilgili yasanın öngördüğü süre boyunca saklanabilir.</li>
+        <li>IP adresleri toplandığı tarihten itibaren 6 ay saklanır ve ardından otomatik silinir; cihaz bazlı etkinlik kayıtları uygulama 90 gün kullanılmazsa otomatik silinir. (İhbar veya yaptırım geçmişi olan kullanıcıların IP adresleri, yaptırım kayıtlarıyla aynı süre saklanır.)</li>
     </ul>
 
     <h2>4. Reddetme Hakkı ve Sonuçları</h2>
@@ -84,6 +86,7 @@
         <li><strong>Aktarılan veriler:</strong> Gönderi başlıkları, gönderi içeriği, yorum içeriği (yalnızca metin; cihaz kimlikleri gibi kişisel tanımlayıcılar aktarılmamaktadır)</li>
         <li><strong>Aktarım amacı:</strong> Uygunsuz içeriğin otomatik olarak tespit edilmesi ve filtrelenmesi</li>
         <li>OpenAI'ın veri işleme uygulamaları hakkında bilgi için lütfen <a href="https://openai.com/privacy" target="_blank">OpenAI Gizlilik Politikası</a>'na başvurun.</li>
+        <li>Hizmetin veri depolama, kimlik doğrulama ve sunucu işlemleri Google LLC'nin Firebase hizmetine (Firestore, Authentication, Cloud Functions, Storage) emanet edilmiştir ve veriler Amerika Birleşik Devletleri'ndeki Google sunucularında saklanır (yurt dışına aktarım). Aktarılan veriler: Bölüm 1'deki tüm öğeler / Zaman ve yöntem: Hizmeti kullandıkça ağ üzerinden iletilir / Saklama: Bölüm 3'e göre. Google'ın veri uygulamaları için Google Gizlilik Politikası'na (<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>) bakın. Verilerinizin yurt dışına aktarılmasını istemiyorsanız topluluk özelliklerini kullanmayı bırakabilir veya uygulama ayarlarındaki 'Verilerimi Sil' seçeneğini kullanabilirsiniz.</li>
         <li>Bildirimlerin iletilmesi amacıyla anlık bildirim belirteçleri Google LLC (Firebase Cloud Messaging) ve Apple Inc. (Apple Push Notification service) aracılığıyla işlenmektedir. Bildirim içeriği, yazarın takma adını ve gönderi veya yorumun bir kısmını içerebilir. BokBulBall anlık bildirimleri için, bildirimleri açmış olan cihazların anlık bildirim belirteci, bildirim dili, saat dilimi ve ülke/bölge ayarı sunucularımızda saklanır ve bildirimler her cihaza kendi yerel saatine göre gönderilir.</li>
     </ul>
 
@@ -106,7 +109,7 @@
     <p>Bu Gizlilik Politikası'nı zaman zaman güncelleyebiliriz. Herhangi bir değişiklik uygulama içinde duyurulacaktır. Değişikliklerin yayınlanmasının ardından Hizmeti kullanmaya devam etmeniz, güncellenmiş politikayı kabul ettiğiniz anlamına gelir.</p>
 
     <div class="footer">
-        <p>Yayın tarihi: 9 Aralık 2026 | Yürürlük tarihi: 9 Aralık 2026</p>
+        <p>Yayın tarihi: 16 Aralık 2026 | Yürürlük tarihi: 16 Aralık 2026</p>
     </div>
 </body>
 </html>

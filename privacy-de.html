@@ -49,9 +49,10 @@
 
     <h2>1. Personenbezogene Daten, die wir erheben</h2>
     <ul>
-        <li><strong>Erforderlich:</strong> Gerätekennung (Geräte-UUID), Benutzername</li>
+        <li><strong>Erforderlich:</strong> Gerätekennung (Geräte-UUID), Anonyme Anmeldekennung, Benutzername</li>
         <li><strong>Optional:</strong> Push-Benachrichtigungstoken, Benachrichtigungssprache, Zeitzone des Geräts und Länder-/Regionseinstellung des Geräts (sofern Sie Pinnwand-Benachrichtigungen oder BokBulBall-Push erlauben — Standortdaten werden nicht erfasst)</li>
         <li><strong>Automatisch bei der Nutzung des Dienstes erfasst:</strong> IP-Adresse, Nutzungsprotokolle des Dienstes (Beitrags- und Kommentarverlauf, Melde- und Sanktionsprotokolle usw.), anonyme Nutzungsstatistiken (App-Version, Betriebssystemversion, Gerätetyp (iPhone/iPad), Tageszeit der Nutzung, Länder-/Regionseinstellung, Anzahl der App-Starts, Spiele und Funktionsnutzungen — aggregierte Informationen, die keine Identifizierung einzelner Personen ermöglichen), Versandprotokolle von BokBulBall-Push (Versandzeitpunkt, Versandergebnis)</li>
+        <li>Geraetebezogenes Aktivitaetsprotokoll: letztes Nutzungsdatum, Anzahl der Nutzungstage, App-Version, App-Sprache und Status der Benachrichtigungseinstellungen (der anonymen Anmeldekennung zugeordnet; wird nach 90 Tagen ohne Nutzung der App automatisch geloescht). Die Nutzungsprotokolle des Dienstes umfassen auch Likes und Blockierlisten.</li>
     </ul>
 
     <h2>2. Zwecke der Datenerhebung</h2>
@@ -73,6 +74,7 @@
         <li>Empfangsdaten für BokBulBall-Push (Push-Benachrichtigungstoken, Benachrichtigungssprache, Zeitzone, Länder-/Regionseinstellung) werden sofort gelöscht, wenn Sie BokBulBall-Push deaktivieren, und automatisch gelöscht, wenn Sie die App 90 Tage lang nicht nutzen.</li>
         <li>Versandprotokolle von BokBulBall-Push (Gerätekennung, Versandzeitpunkt, Versandergebnis) werden zur Überprüfung der Zustellung und zur Verbesserung des Dienstes 90 Tage lang aufbewahrt und anschließend automatisch gelöscht.</li>
         <li>Darüber hinaus können personenbezogene Daten, sofern dies nach geltendem Recht erforderlich ist, für den gesetzlich vorgeschriebenen Zeitraum aufbewahrt werden.</li>
+        <li>IP-Adressen werden 6 Monate ab Erhebung gespeichert und dann automatisch geloescht; geraetebezogene Aktivitaetsprotokolle werden nach 90 Tagen ohne Nutzung der App automatisch geloescht. (IP-Adressen von Nutzern mit Melde- oder Sanktionshistorie werden so lange wie deren Sanktionsprotokolle aufbewahrt.)</li>
     </ul>
 
     <h2>4. Recht auf Verweigerung der Einwilligung und Folgen</h2>
@@ -84,6 +86,7 @@
         <li><strong>Übermittelte Daten:</strong> Beitragstitel, Beitragsinhalte, Kommentarinhalte (nur Text; keine persönlichen Kennungen wie Geräte-IDs werden übermittelt)</li>
         <li><strong>Zweck der Übermittlung:</strong> Automatische Erkennung und Filterung unangemessener Inhalte</li>
         <li>Informationen zu den Datenschutzpraktiken von OpenAI finden Sie in der <a href="https://openai.com/privacy" target="_blank">Datenschutzerklärung von OpenAI</a>.</li>
+        <li>Datenspeicherung, Authentifizierung und Serververarbeitung des Dienstes sind an Firebase von Google LLC (Firestore, Authentication, Cloud Functions, Storage) ausgelagert; die Daten werden auf Google-Servern in den USA gespeichert (Drittlandtransfer). Uebermittelte Daten: alle in Abschnitt 1 genannten Daten / Zeitpunkt und Art: laufende Uebertragung ueber das Netzwerk bei Nutzung des Dienstes / Speicherdauer: gemaess Abschnitt 3. Zur Datenverarbeitung durch Google siehe die Google-Datenschutzerklaerung (<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>). Wenn Sie keine Uebermittlung ins Ausland wuenschen, koennen Sie die Community-Funktionen nicht mehr nutzen oder in den App-Einstellungen „Meine Daten loeschen“ verwenden.</li>
         <li>Zur Zustellung von Benachrichtigungen werden Push-Benachrichtigungstoken über Google LLC (Firebase Cloud Messaging) und Apple Inc. (Apple Push Notification service) verarbeitet. Benachrichtigungsinhalte können den Benutzernamen des Verfassers sowie einen Teil des Beitrags oder Kommentars enthalten. Für BokBulBall-Push werden das Push-Benachrichtigungstoken, die Benachrichtigungssprache, die Zeitzone und die Länder-/Regionseinstellung der Geräte, auf denen der Empfang aktiviert ist, auf unseren Servern gespeichert, damit die Benachrichtigungen jedem Gerät zu seiner Ortszeit zugestellt werden.</li>
     </ul>
 
@@ -106,7 +109,7 @@
     <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden innerhalb der App bekannt gegeben. Die fortgesetzte Nutzung des Dienstes nach Veröffentlichung der Änderungen gilt als Zustimmung zur aktualisierten Erklärung.</p>
 
     <div class="footer">
-        <p>Veröffentlicht: 9. Dezember 2026 | In Kraft getreten: 9. Dezember 2026</p>
+        <p>Veröffentlicht: 16. Dezember 2026 | In Kraft getreten: 16. Dezember 2026</p>
     </div>
 </body>
 </html>

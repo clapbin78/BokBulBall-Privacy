@@ -49,9 +49,10 @@
 
     <h2>1. Data Pribadi yang Kami Kumpulkan</h2>
     <ul>
-        <li><strong>Wajib:</strong> Pengenal perangkat (UUID Perangkat), nama panggilan</li>
+        <li><strong>Wajib:</strong> Pengenal perangkat (UUID Perangkat), Pengenal masuk anonim, nama panggilan</li>
         <li><strong>Opsional:</strong> Token notifikasi push, bahasa notifikasi, zona waktu perangkat, dan pengaturan negara/wilayah perangkat (jika Anda mengizinkan notifikasi papan pengumuman atau push BokBulBall — data lokasi tidak dikumpulkan)</li>
         <li><strong>Dikumpulkan secara otomatis selama penggunaan Layanan:</strong> Alamat IP, catatan penggunaan Layanan (riwayat postingan dan komentar, catatan laporan dan sanksi, dll.), statistik penggunaan anonim (versi aplikasi, versi sistem operasi, jenis perangkat (iPhone/iPad), jam penggunaan, pengaturan negara/wilayah, jumlah peluncuran, permainan, dan penggunaan fitur — informasi agregat yang tidak dapat mengidentifikasi individu), catatan pengiriman push BokBulBall (waktu pengiriman, hasil pengiriman)</li>
+        <li>Catatan aktivitas per perangkat: tanggal penggunaan terakhir, jumlah hari penggunaan, versi aplikasi, bahasa aplikasi, dan status pengaturan notifikasi (terkait dengan pengenal masuk anonim; dihapus otomatis setelah 90 hari tidak menggunakan aplikasi). Catatan penggunaan Layanan mencakup suka dan daftar pengguna yang diblokir.</li>
     </ul>
 
     <h2>2. Tujuan Pengumpulan Data</h2>
@@ -73,6 +74,7 @@
         <li>Informasi penerimaan push BokBulBall (token notifikasi push, bahasa notifikasi, zona waktu, pengaturan negara/wilayah) akan segera dihapus saat Anda menonaktifkan push BokBulBall, dan akan dihapus secara otomatis jika Anda tidak menggunakan aplikasi selama 90 hari.</li>
         <li>Catatan pengiriman push BokBulBall (pengenal perangkat, waktu pengiriman, hasil pengiriman) disimpan selama 90 hari untuk tujuan konfirmasi pengiriman dan peningkatan Layanan, kemudian dihapus secara otomatis.</li>
         <li>Selain itu, apabila diwajibkan oleh hukum yang berlaku, data pribadi dapat disimpan selama jangka waktu yang ditentukan oleh hukum tersebut.</li>
+        <li>Alamat IP disimpan selama 6 bulan sejak dikumpulkan lalu dihapus otomatis; catatan aktivitas per perangkat dihapus otomatis setelah 90 hari tidak menggunakan aplikasi. (Alamat IP pengguna dengan riwayat laporan atau sanksi disimpan selama periode yang sama dengan catatan sanksinya.)</li>
     </ul>
 
     <h2>4. Hak untuk Menolak dan Konsekuensinya</h2>
@@ -84,6 +86,7 @@
         <li><strong>Data yang dikirimkan:</strong> Judul postingan, isi postingan, isi komentar (hanya teks; tidak ada pengenal pribadi seperti ID perangkat yang dikirimkan)</li>
         <li><strong>Tujuan pengiriman:</strong> Deteksi dan penyaringan otomatis konten yang tidak pantas</li>
         <li>Untuk informasi tentang praktik penanganan data OpenAI, silakan merujuk pada <a href="https://openai.com/privacy" target="_blank">Kebijakan Privasi OpenAI</a>.</li>
+        <li>Penyimpanan data, autentikasi, dan pemrosesan server Layanan dipercayakan kepada Firebase dari Google LLC (Firestore, Authentication, Cloud Functions, Storage), dan data disimpan di server Google yang berlokasi di Amerika Serikat (transfer lintas negara). Data yang ditransfer: semua item di Bagian 1 / Kapan dan bagaimana: dikirim melalui jaringan saat Anda menggunakan Layanan / Penyimpanan: sesuai Bagian 3. Untuk praktik data Google, lihat Kebijakan Privasi Google (<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>). Jika Anda tidak ingin data ditransfer ke luar negeri, Anda dapat berhenti menggunakan fitur komunitas atau menggunakan 'Hapus Data Saya' di pengaturan aplikasi.</li>
         <li>Untuk mengirimkan notifikasi, token notifikasi push diproses melalui Google LLC (Firebase Cloud Messaging) dan Apple Inc. (Apple Push Notification service). Isi notifikasi dapat mencakup nama panggilan penulis dan sebagian isi postingan atau komentar. Untuk push BokBulBall, kami menyimpan token notifikasi push, bahasa notifikasi, zona waktu, dan pengaturan negara/wilayah dari perangkat yang mengaktifkan penerimaan di server kami agar notifikasi dapat dikirimkan ke setiap perangkat sesuai waktu setempatnya.</li>
     </ul>
 
@@ -106,7 +109,7 @@
     <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Setiap perubahan akan diumumkan di dalam aplikasi. Penggunaan Layanan secara berkelanjutan setelah perubahan dipublikasikan merupakan penerimaan terhadap kebijakan yang diperbarui.</p>
 
     <div class="footer">
-        <p>Tanggal publikasi: 9 Desember 2026 | Tanggal berlaku: 9 Desember 2026</p>
+        <p>Tanggal publikasi: 16 Desember 2026 | Tanggal berlaku: 16 Desember 2026</p>
     </div>
 </body>
 </html>

@@ -49,9 +49,10 @@
 
     <h2>1. Dados pessoais que coletamos</h2>
     <ul>
-        <li><strong>Obrigatórios:</strong> Identificador do dispositivo (UUID do dispositivo), apelido</li>
+        <li><strong>Obrigatórios:</strong> Identificador do dispositivo (UUID do dispositivo), Identificador de login anonimo, apelido</li>
         <li><strong>Opcionais:</strong> Token de notificação push, idioma das notificações, fuso horário do dispositivo e configuração de país/região do dispositivo (caso você permita as notificações do quadro de avisos ou as notificações push do BokBulBall — dados de localização não são coletados)</li>
         <li><strong>Coletados automaticamente durante o uso do Serviço:</strong> Endereço IP, registros de uso do Serviço (histórico de publicações e comentários, registros de denúncias e sanções, etc.), estatísticas de uso anônimas (versão do aplicativo, versão do sistema operacional, tipo de dispositivo (iPhone/iPad), horário de uso, configuração de país/região, número de aberturas, partidas e uso de recursos — informações agregadas que não permitem identificar pessoas), registros de envio das notificações push do BokBulBall (horário de envio, resultado do envio)</li>
+        <li>Registro de atividade por dispositivo: data do ultimo uso, numero de dias de uso, versao do aplicativo, idioma do aplicativo e estado das configuracoes de notificacao (vinculado ao identificador de login anonimo; excluido automaticamente apos 90 dias sem uso do aplicativo). Os registros de uso do Servico incluem curtidas e listas de usuarios bloqueados.</li>
     </ul>
 
     <h2>2. Finalidades da coleta de dados</h2>
@@ -73,6 +74,7 @@
         <li>As informações de recebimento das notificações push do BokBulBall (token de notificação push, idioma das notificações, fuso horário e configuração de país/região) são excluídas imediatamente quando você desativa as notificações push do BokBulBall e excluídas automaticamente caso você não use o aplicativo por 90 dias.</li>
         <li>Os registros de envio das notificações push do BokBulBall (identificador do dispositivo, horário de envio, resultado do envio) são retidos por 90 dias para fins de confirmação do envio e melhoria do Serviço e, em seguida, excluídos automaticamente.</li>
         <li>Além disso, quando exigido pela legislação aplicável, os dados pessoais poderão ser retidos pelo período especificado pela respectiva lei.</li>
+        <li>Os enderecos IP sao mantidos por 6 meses a partir da coleta e depois excluidos automaticamente; os registros de atividade por dispositivo sao excluidos automaticamente apos 90 dias sem uso do aplicativo. (Enderecos IP de usuarios com historico de denuncias ou sancoes sao mantidos pelo mesmo periodo de seus registros de sancao.)</li>
     </ul>
 
     <h2>4. Direito de recusa e consequências</h2>
@@ -84,6 +86,7 @@
         <li><strong>Dados transmitidos:</strong> Títulos de publicações, conteúdo de publicações, conteúdo de comentários (apenas texto; nenhum identificador pessoal, como IDs de dispositivo, é transmitido)</li>
         <li><strong>Finalidade da transmissão:</strong> Detecção e filtragem automática de conteúdo inadequado</li>
         <li>Para informações sobre as práticas de tratamento de dados da OpenAI, consulte a <a href="https://openai.com/privacy" target="_blank">Política de Privacidade da OpenAI</a>.</li>
+        <li>O armazenamento de dados, a autenticacao e o processamento em servidor do Servico sao confiados ao Firebase do Google LLC (Firestore, Authentication, Cloud Functions, Storage), e os dados sao armazenados em servidores do Google localizados nos Estados Unidos (transferencia internacional). Dados transferidos: todos os itens da secao 1 / Quando e como: transmitidos pela rede durante o uso do Servico / Retencao: conforme a secao 3. Para as praticas de dados do Google, consulte a Politica de Privacidade do Google (<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>). Se nao desejar que seus dados sejam transferidos ao exterior, voce pode parar de usar os recursos da comunidade ou usar "Excluir meus dados" nas configuracoes do aplicativo.</li>
         <li>Para o envio de notificações, os tokens de notificação push são processados por meio da Google LLC (Firebase Cloud Messaging) e da Apple Inc. (Apple Push Notification service). O conteúdo das notificações pode incluir o apelido do autor e parte da publicação ou do comentário. Para as notificações push do BokBulBall, armazenamos em nossos servidores o token de notificação push, o idioma das notificações, o fuso horário e a configuração de país/região dos dispositivos que ativaram o recebimento, a fim de enviá-las a cada dispositivo no seu horário local.</li>
     </ul>
 
@@ -106,7 +109,7 @@
     <p>Podemos atualizar esta Política de Privacidade periodicamente. Quaisquer alterações serão comunicadas dentro do aplicativo. O uso continuado do Serviço após a publicação das alterações constitui aceitação da política atualizada.</p>
 
     <div class="footer">
-        <p>Data de publicação: 9 de dezembro de 2026 | Data de vigência: 9 de dezembro de 2026</p>
+        <p>Data de publicação: 16 de dezembro de 2026 | Data de vigência: 16 de dezembro de 2026</p>
     </div>
 </body>
 </html>
